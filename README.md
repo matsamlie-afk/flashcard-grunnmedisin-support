@@ -3,8 +3,7 @@
 Static, bilingual privacy and support pages for Flashcard Grunnmedisin.
 
 - No analytics, advertising, cookies, or remote assets are included.
-- Public support contact: [matsamlie@gmail.com](mailto:matsamlie@gmail.com),
-  with this repository's GitHub Issues page as an additional public channel.
+- Support contact: [matsamlie@gmail.com](mailto:matsamlie@gmail.com), the only feedback channel.
 - Published with GitHub Pages from `main` at the repository root:
   [Support](https://matsamlie-afk.github.io/flashcard-grunnmedisin-support/support/)
   and [Privacy](https://matsamlie-afk.github.io/flashcard-grunnmedisin-support/privacy/).
